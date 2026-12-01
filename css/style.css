@@ -1,0 +1,97 @@
+
+body {
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    color: #263445;
+    padding-bottom: 40px;
+}
+
+.container {
+    max-width: 850px;
+}
+
+h1 {
+    color: #1e3a5f;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 30px !important;
+}
+
+.card {
+    background-color: white;
+    border: none;
+    border-radius: 14px;
+    padding: 25px !important;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06) !important;
+}
+
+h4 {
+    color: #1e3a5f;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #475569;
+}
+
+.form-control {
+    border: 1px solid #dbe3ed;
+    border-radius: 8px;
+    padding: 11px;
+}
+
+.form-control:focus {
+    border-color: #3978bd;
+    box-shadow: 0 0 0 3px rgba(57, 120, 189, 0.12);
+}
+
+.btn {
+    border: none;
+    border-radius: 8px;
+    padding: 11px 20px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #245b91;
+}
+
+.btn-primary:hover {
+    background-color: #19446f;
+}
+
+.btn-success {
+    background-color: #23836b;
+}
+
+.btn-success:hover {
+    background-color: #176650;
+}
+
+#studentsList li {
+    padding: 13px;
+    border-color: #e5eaf0;
+}
+
+#report {
+    background-color: #f1f5f9;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+#errorMessage {
+    border-radius: 9px;
+}
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 18px !important;
+    }
+}
